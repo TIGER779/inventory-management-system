@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="our_pane" prefHeight="600.0" prefWidth="1080.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="GUI.YourAccountController">
+   <children>
+      <TextField fx:id="username_textfield" layoutX="465.0" layoutY="229.0" />
+      <Label layoutX="376.0" layoutY="229.0" text="Username">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <Label layoutX="378.0" layoutY="273.0" text="Password">
+         <font>
+            <Font size="18.0" />
+         </font></Label>
+      <PasswordField fx:id="passwordField" layoutX="465.0" layoutY="274.0" />
+      <Label contentDisplay="CENTER" layoutY="22.0" prefHeight="93.0" prefWidth="1080.0" text="                    Your Account" textAlignment="CENTER">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+      <Button fx:id="lofout_button" layoutX="384.0" layoutY="326.0" mnemonicParsing="false" onAction="#logOut" text="Logout">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="edityourdata_button" layoutX="496.0" layoutY="326.0" mnemonicParsing="false" onAction="#goToEditingData" text="Edit Your Data">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="clienthome_button" layoutX="28.0" layoutY="22.0" mnemonicParsing="false" onAction="#goToClientHome" text="Home">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

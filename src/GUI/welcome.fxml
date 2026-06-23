@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1080.0" style="-fx-background-color: #647C90;" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="GUI.WelcomeController">
+   <children>
+      <Label layoutX="421.0" layoutY="161.0" prefHeight="197.0" prefWidth="278.0" text="welcome" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="56.0" />
+         </font>
+      </Label>
+      <Label fx:id="totext" layoutX="504.0" layoutY="600.0" prefHeight="27.0" prefWidth="72.0" text="to" textFill="WHITE">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="39.0" />
+         </font>
+      </Label>
+      <Label fx:id="metroooo" layoutX="398.0" layoutY="575.0" text="Metrooooo" textFill="#f4f4f4">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="60.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="imagebasket" fitHeight="198.0" fitWidth="256.0" layoutY="402.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/shopping-cart.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="896.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/inventory.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="startbutton" layoutX="337.0" layoutY="272.0" mnemonicParsing="false" onAction="#buttonWelcome" opacity="0.0" prefHeight="260.0" prefWidth="318.0" text="Button" />
+   </children>
+</AnchorPane>

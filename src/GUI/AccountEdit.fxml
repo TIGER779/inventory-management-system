@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="1080.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="GUI.AccountEditController">
+    <children>
+        <TextField fx:id="username_textfield" layoutX="465.0" layoutY="179.0" />
+        <Label layoutX="376.0" layoutY="178.0" text="Username">
+            <font>
+                <Font size="18.0" />
+            </font></Label>
+        <Label layoutX="378.0" layoutY="223.0" text="Password">
+            <font>
+                <Font size="18.0" />
+            </font></Label>
+        <PasswordField fx:id="passwordField" layoutX="464.0" layoutY="224.0" />
+        <Button fx:id="home_button" layoutX="28.0" layoutY="22.0" mnemonicParsing="false" onAction="#goToClientHome" text="Home">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Button>
+      <Button fx:id="submit_button" layoutX="498.0" layoutY="260.0" mnemonicParsing="false" onAction="#editSubmit" text="Submit">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="292.0" layoutY="22.0" text="Editing Your Data">
+         <font>
+            <Font size="64.0" />
+         </font>
+      </Label>
+    </children>
+
+</AnchorPane>

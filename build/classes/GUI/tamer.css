@@ -1,0 +1,14 @@
+
+
+#searchbar{
+    -fx-border-width: 2px;
+    -fx-border-style: solid;
+    -fx-border-radius: 10px;
+
+}.button:hover{
+    -fx-background-color: #c4c2c2;
+     -fx-text-alignment: center;
+     -fx-translate-y:-5;
+ }
+
+
